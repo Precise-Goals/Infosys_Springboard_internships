@@ -232,11 +232,17 @@ Topics: testing (pytest), performance/optimization, basic logging, error handlin
 * Identify overfitting or underfitting
 ```
 
-## Author
+## Student Intern
 
 ```
 Name  : Sarthak Tulsidas Patil
 Email : sarthakpatil.ug@gmail.com
+```
+## Mentor
+
+```
+Name: Satya Sai Esaparu
+Email: springboardmentor943x@gmail.com
 ```
 
 ### Made for Infosys Springboard Internship
